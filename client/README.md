@@ -1,3 +1,7 @@
+# Current build setup
+
+This app now uses Vite and Vitest with Node.js 24. See [the security update notes](../SECURITY_UPDATES.md) for current commands. The CRA documentation below is retained for historical reference.
+
 This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app).
 
 Below you will find some information on how to perform common tasks.<br>
